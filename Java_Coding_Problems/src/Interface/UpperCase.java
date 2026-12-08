@@ -4,6 +4,10 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.function.Function;
 
+
+//Problem 1: Convert Names to Uppercase
+//Given a list of names, use the Function functional interface and Stream API to convert all names into uppercase.
+
 public class UpperCase {
    public static void main(String[] args) {
        List<String> list = Arrays.asList("Hello", "World");
